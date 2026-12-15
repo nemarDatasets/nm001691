@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "A Conversational Brain-Artificial Intelligence Interface",
+  "description": "Raw 6-channel EEG recordings from five participants performing a code-modulated visual evoked potential (cVEP) brain-computer interface experiment, totaling about 4.5 hours at 1000 Hz. Each continuous recording contains resting-state (eyes open and closed), calibration, training and evaluation blocks, annotated with stimulus markers. The data support research on a conversational brain-AI interface and cVEP-based BCI decoding.",
+  "methods_description": "EEG was recorded from six channels (PO3, PO4, Oz, POz, O9, O10) at 1000 Hz using a Bittium NeurOne system, with files converted to BrainVision format. Each participant completed one continuous session including resting-state, calibration, training and evaluation blocks with cVEP flashing stimuli. Event markers follow the upstream trigger table.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Meunier, Anja": {
       "orcid": "0000-0003-1039-0834"
@@ -28,43 +33,6 @@
       ]
     }
   },
-  "related_identifiers": [
-    {
-      "identifier": "10.5281/zenodo.15599286",
-      "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
-    },
-    {
-      "identifier": "https://github.com/nemarDatasets/nm001691",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://nemar.org/dataset/nm001691",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    }
-  ],
-  "title": "A Conversational Brain-Artificial Intelligence Interface",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
-  "resource_type_general": "Dataset",
-  "modalities": [
-    "eeg"
-  ],
-  "resource_type_specific": "EEG Dataset",
-  "sizes": [
-    "424 MB (11 files)"
-  ],
-  "formats": [
-    ".eeg",
-    ".json",
-    ".tsv",
-    ".vhdr",
-    ".vmrk"
-  ],
-  "description": "Raw 6-channel EEG recordings from five participants performing a code-modulated visual evoked potential (cVEP) brain-computer interface experiment. Each continuous recording contains resting-state (eyes open and closed), calibration, training and evaluation blocks, totalling about 4.5 hours. The data support research on a conversational brain-AI interface and were converted to BIDS from the original Zenodo deposit.",
-  "methods_description": "EEG was recorded from 6 channels (PO3, PO4, Oz, POz, O9, O10) at 1000 Hz using a Bittium NeurOne system, then exported to BrainVision format. Each recording is one continuous file with resting-state, calibration, training and evaluation blocks. Stimulus markers denote cVEP flashing onset and offset and trial structure.",
   "keywords": [
     {
       "term": "EEG"
@@ -89,5 +57,39 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
     }
   ],
-  "source_hash": "c75edd9d1df2703ba022e7a46b0f492287302ae657e42f097ec0df23dda77b5e"
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.15599286",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001691",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001691",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "sizes": [
+    "424 MB (11 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk",
+    ".yml"
+  ],
+  "source_hash": "40cd70440f5468a7c14b222c53e1d1e7def1b4174291374774b6f5c332774c03"
 }
