@@ -30,5 +30,6 @@
   "EthicsApprovals": [
     "The study protocol was evaluated and approved by the Ethics Committee of the University of Vienna prior to the start of the study."
   ],
-  "Version": "1.0.0"
+  "Version": "1.0.0",
+  "DatasetDOI": "10.82901/nemar.nm001691"
 }
