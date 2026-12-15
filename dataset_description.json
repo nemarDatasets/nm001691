@@ -1,0 +1,34 @@
+{
+  "Name": "A Conversational Brain-Artificial Intelligence Interface",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Meunier, Anja",
+    "Žák, Michal Robert",
+    "Munz, Lucas",
+    "Garkot, Sofiya",
+    "Eder, Manuel",
+    "Xu, Jiachen",
+    "Grosse-Wentrup, Moritz"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://zenodo.org/records/15599286",
+      "DOI": "doi:10.5281/zenodo.15599286"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the source record: Meunier, A., Žák, M. R., Munz, L., Garkot, S., Eder, M., Xu, J., Grosse-Wentrup, M. A Conversational Brain-Artificial Intelligence Interface [Data set]. Zenodo. https://doi.org/10.5281/zenodo.15599286",
+  "GeneratedBy": [
+    {
+      "Name": "MNE-BIDS",
+      "Version": "0.20.0",
+      "CodeURL": "https://mne.tools/mne-bids/",
+      "Description": "Conversion of the upstream BrainVision files to BIDS naming; signals copied as stored."
+    }
+  ],
+  "EthicsApprovals": [
+    "The study protocol was evaluated and approved by the Ethics Committee of the University of Vienna prior to the start of the study."
+  ],
+  "Version": "1.0.0"
+}

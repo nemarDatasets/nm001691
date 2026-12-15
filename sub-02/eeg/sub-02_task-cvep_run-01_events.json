@@ -1,0 +1,46 @@
+{
+  "onset": {
+    "Description": "Onset (in seconds) of the event from the beginning of the first datapoint. Negative onsets account for events before the first stored data point.",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Duration of the event in seconds from onset. Must be zero, positive, or 'n/a' if unavailable. A zero value indicates an impulse event. ",
+    "Units": "s"
+  },
+  "sample": {
+    "Description": "The event onset time in number of sampling points.First sample is 0."
+  },
+  "value": {
+    "Description": "Numeric marker code as stored in the BrainVision marker file (S<code>)."
+  },
+  "trial_type": {
+    "Description": "Marker name as given in the source record's trigger table.",
+    "Levels": {
+      "experiment_start": "Marker S100 in the source record's trigger table (no further description given upstream)",
+      "rs_open_start": "Marker S200 in the source record's trigger table (no further description given upstream)",
+      "rs_open_end": "Marker S201 in the source record's trigger table (no further description given upstream)",
+      "rs_closed_start": "Marker S210 in the source record's trigger table (no further description given upstream)",
+      "rs_closed_end": "Marker S211 in the source record's trigger table (no further description given upstream)",
+      "calibration_block_start": "Marker S110 in the source record's trigger table (no further description given upstream)",
+      "calibration_block_end": "Marker S111 in the source record's trigger table (no further description given upstream)",
+      "training_start": "Marker S120 in the source record's trigger table (no further description given upstream)",
+      "new_block_train": "Marker S129 in the source record's trigger table (no further description given upstream)",
+      "training_end": "Marker S121 in the source record's trigger table (no further description given upstream)",
+      "evaluation_start": "Marker S130 in the source record's trigger table (no further description given upstream)",
+      "new_block_eval": "Marker S139 in the source record's trigger table (no further description given upstream)",
+      "evaluation_end": "Marker S131 in the source record's trigger table (no further description given upstream)",
+      "accucary_eval_block_start": "Marker S140 in the source record's trigger table (no further description given upstream)",
+      "accucary_eval_block_end": "Marker S141 in the source record's trigger table (no further description given upstream)",
+      "experiment_end": "Marker S101 in the source record's trigger table (no further description given upstream)",
+      "trial_start": "Marker S1 in the source record's trigger table (no further description given upstream)",
+      "rec_audio_start": "Marker S2 in the source record's trigger table (no further description given upstream)",
+      "rec_audio_end": "Marker S3 in the source record's trigger table (no further description given upstream)",
+      "stim_start": "Marker S4 in the source record's trigger table (no further description given upstream)",
+      "stim_end": "Marker S5 in the source record's trigger table (no further description given upstream)",
+      "stim_new_rep": "Marker S6 in the source record's trigger table (no further description given upstream)",
+      "audio_start": "Marker S7 in the source record's trigger table (no further description given upstream)",
+      "audio_end": "Marker S8 in the source record's trigger table (no further description given upstream)",
+      "trial_end": "Marker S9 in the source record's trigger table (no further description given upstream)"
+    }
+  }
+}

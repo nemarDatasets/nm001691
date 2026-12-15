@@ -1,0 +1,7 @@
+name	type	units	low_cutoff	high_cutoff	description	sampling_frequency	status	status_description
+PO3	EEG	µV	n/a	n/a	ElectroEncephaloGram	1000.0	good	n/a
+PO4	EEG	µV	n/a	n/a	ElectroEncephaloGram	1000.0	good	n/a
+Oz	EEG	µV	n/a	n/a	ElectroEncephaloGram	1000.0	good	n/a
+POz	EEG	µV	n/a	n/a	ElectroEncephaloGram	1000.0	good	n/a
+O9	EEG	µV	n/a	n/a	ElectroEncephaloGram	1000.0	good	n/a
+O10	EEG	µV	n/a	n/a	ElectroEncephaloGram	1000.0	good	n/a

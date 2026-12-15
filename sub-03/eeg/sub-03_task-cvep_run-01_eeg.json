@@ -1,0 +1,20 @@
+{
+  "TaskName": "cvep",
+  "Manufacturer": "Bittium Biosignals",
+  "PowerLineFrequency": "n/a",
+  "SamplingFrequency": 1000.0,
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 2630.065,
+  "RecordingType": "continuous",
+  "EEGReference": "n/a",
+  "EEGGround": "n/a",
+  "EEGPlacementScheme": "n/a",
+  "EEGChannelCount": 6,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0,
+  "ManufacturersModelName": "NeurOne",
+  "TaskDescription": "Code-modulated visual evoked potential (cVEP) brain-computer interface experiment with resting-state, calibration, training and evaluation blocks (task label taken from the source record's wording 'cVEP selections')."
+}

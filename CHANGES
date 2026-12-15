@@ -1,0 +1,2 @@
+1.0.0 2026-12-15
+  - Initial BIDS conversion of Zenodo record 10.5281/zenodo.15599286 (version DOI 10.5281/zenodo.15599286, published 2024-02-22). Raw BrainVision signals copied unchanged; markers rewritten to BIDS events.
